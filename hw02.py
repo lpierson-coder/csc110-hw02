@@ -1,4 +1,6 @@
-#used: w3schools, 
+# Name: Letha Pierson
+# Partners: N/A
+# Resources used: w3schools, 
 # Task 1.1:
 #  Complete the function "read_two_ints" below:
 def read_two_ints():
