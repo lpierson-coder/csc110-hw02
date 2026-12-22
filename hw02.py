@@ -17,8 +17,9 @@ def read_two_ints():
 # Task 2.1:
 #  Complete the function "compute_multadd" below:
 def compute_multadd(a, b):
-    """Adding mult. variables"""
+    """Multiply and divide two numbers."""
     answer = (a * b) / (a + b)
+    print("mult result:", a * b)
     return answer
     
     # ADD a Docstring for this function
@@ -29,8 +30,9 @@ def compute_multadd(a, b):
 # Task 3.1:
 #  Complete the function "print_fancy" below:
 def print_fancy(a, b, ab_multadd):
-    """Print the values in a fancy format"""
+    """Print the values in a fancy format."""
     print("****************")
+    print("RESULTS:")
     print(a, b, ab_multadd)
     print("****************")
     
@@ -50,33 +52,3 @@ def main ():
     #  store the returned values into two variables: x and y
 
     # TODO: add your call instead of this line
-    
-
-    # Task 2.2:
-    #  Add one line below to call multadd (note that it returns one value)
-    xy_multadd = compute_multadd(x, y)
-    
-    #  the call should provide the arguments x, and y you obtained above;
-    #  store the returned value in a variable called xy_multadd
-
-    # TODO: add your call instead of this line
-
-    # Task 3.2:
-    #  Complete The line below to call print_fancy
-    print_fancy(x, y, xy_multadd)
-    
-    #  the call should provide the arguments x, y, and xy_multadd you obtained above;
-
-    # TODO: add your call instead of this line
-
-
-    # Do not modify this final print statement
-    print("The End")
-
-# Do not modify these two lines
-if __name__ == "__main__":
-    main()
-
-# Do not modify these two lines
-if __name__ == "__main__":
-    main()
