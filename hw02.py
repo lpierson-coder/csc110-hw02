@@ -38,7 +38,7 @@ def print_fancy(a, b, ab_multadd):
     print("first number:", a)
     print("second number:", b)
     print("multadd result:", ab_multadd)
-    print("****************")
+    print("================")
     
     # ADD a Docstring for this function
     # the pass shown below is a placeholder to make sure this runs
@@ -82,4 +82,3 @@ def main ():
 # Do not modify these two lines
 if __name__ == "__main__":
     main()
-
